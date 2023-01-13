@@ -1,0 +1,5 @@
+assets/js/icheck/skins/minimal/pink@2x.png
+assets/less/font-icons/entypo/font/entypo.svg
+assets/js/icheck/skins/flat/yellow.css
+assets/js/select2/select2_locale_ko.js
+assets/js/jquery-ui/js/jquery-ui-1.10.3.custom.js
