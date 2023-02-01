@@ -1,0 +1,5 @@
+system/database/drivers/postgre/postgre_driver.php
+application/views/backend/teacher/class_routine.php
+application/views/backend/student/student_information.php
+assets/less/bs-less/component-animations.less
+assets/js/select2/select2_locale_is.js

@@ -1,0 +1,5 @@
+assets/less/neon-less/members.less
+assets/js/select2/select2_locale_hu.js
+system/helpers/dompdf/include/block_renderer.cls.php
+assets/js/jquery.nicescroll.min.js
+application/views/backend/teacher/manage_profile.php
