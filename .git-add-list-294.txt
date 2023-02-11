@@ -1,0 +1,5 @@
+assets/js/select2/bower.json
+application/views/backend/teacher/manage_attendance.php
+application/views/backend/student/marks.php
+system/helpers/dompdf/include/table_cell_renderer.cls.php
+assets/js/icheck/skins/square/red.png
