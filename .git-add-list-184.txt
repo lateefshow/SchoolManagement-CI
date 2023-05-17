@@ -1,0 +1,5 @@
+assets/js/icheck/skins/flat/green.png
+assets/js/icheck/skins/flat/red.css
+assets/js/fileinput.js
+application/views/errors/index.html
+assets/less/bs-less/code.less
