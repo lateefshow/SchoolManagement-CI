@@ -1,0 +1,5 @@
+application/views/backend/admin/modal_edit_dormitory.php
+assets/js/uikit/addons/js/notify.js
+assets/less/neon-less/portlets.less
+assets/js/select2/select2_locale_id.js
+assets/less/neon-less/skin-variants.less
