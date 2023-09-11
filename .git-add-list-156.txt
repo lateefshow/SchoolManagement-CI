@@ -1,0 +1,5 @@
+assets/js/icheck/skins/minimal/minimal.png
+assets/js/icheck/skins/futurico/futurico@2x.png
+.git-add-list-20.txt
+.git-add-list-119.txt
+system/helpers/file_helper.php
