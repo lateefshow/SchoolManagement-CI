@@ -1,0 +1,5 @@
+application/views/backend/admin/modal_edit_class_routine.php
+system/helpers/dompdf/www/test/images/png/resultg_bla.gif
+assets/js/wysihtml5/bootstrap-wysihtml5.js
+assets/js/icheck/skins/flat/orange@2x.png
+assets/images/flag/hungarian.png
