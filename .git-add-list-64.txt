@@ -1,0 +1,5 @@
+application/views/backend/teacher/modal_edit_subject.php
+.git-add-list-210.txt
+application/views/backend/teacher/class.php
+.git-add-list-236.txt
+assets/js/icheck/skins/line/grey.css
