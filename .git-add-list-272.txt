@@ -1,0 +1,5 @@
+assets/js/select2/select2_locale_lv.js
+.git-add-list-269.txt
+assets/less/font-icons/font-awesome/fonts/fontawesome-webfont.woff
+system/helpers/dompdf/lib/fonts/DejaVuSansMono-BoldOblique.ttf
+assets/js/gsap/plugins/CSSPlugin.min.js
