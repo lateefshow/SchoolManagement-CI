@@ -1,0 +1,5 @@
+application/views/backend/student/dashboard.php
+assets/js/icheck/skins/minimal/purple@2x.png
+system/libraries/Cache/drivers/index.html
+application/views/errors/cli/index.html
+assets/css/font-icons/entypo/css/entypo-ie7.css
