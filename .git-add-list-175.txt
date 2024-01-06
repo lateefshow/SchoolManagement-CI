@@ -1,0 +1,5 @@
+application/views/backend/admin/online_admission.php
+.git-add-list-116.txt
+assets/less/other-less/toastr.less
+system/helpers/dompdf/include/tcpdf_adapter.cls.php
+assets/js/icheck/skins/square/green.css
