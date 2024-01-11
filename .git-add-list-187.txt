@@ -1,0 +1,5 @@
+system/helpers/dompdf/lib/fonts/Helvetica-BoldOblique.afm
+system/helpers/dompdf/include/text_frame_reflower.cls.php
+system/helpers/dompdf/www/test/encoding_entities.html
+system/language/english/migration_lang.php
+application/views/backend/admin/section_add.php
