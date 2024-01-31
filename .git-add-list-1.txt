@@ -1,0 +1,5 @@
+application/views/backend/admin/message.php
+application/views/backend/admin/student_marksheet.php
+.git-add-list-277.txt
+.git-add-list-198.txt
+assets/js/icheck/skins/minimal/pink.png
