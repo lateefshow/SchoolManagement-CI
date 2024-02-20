@@ -1,0 +1,5 @@
+.git-add-list-167.txt
+assets/js/icheck/skins/minimal/orange.png
+assets/js/icheck/skins/minimal/yellow.png
+.git-add-list-32.txt
+application/views/backend/install.php
