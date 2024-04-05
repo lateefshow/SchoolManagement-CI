@@ -1,0 +1,5 @@
+.git-add-list-258.txt
+.git-add-list-224.txt
+.git-add-list-19.txt
+application/views/backend/admin/expense_add.php
+application/views/backend/footer.php
