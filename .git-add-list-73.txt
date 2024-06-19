@@ -1,0 +1,5 @@
+assets/js/icheck/skins/square/grey@2x.png
+assets/js/vertical-timeline/README.md
+assets/js/icheck/skins/square/square.css
+assets/less/other-less/lesshat.less
+assets/js/select2/select2_locale_it.js
