@@ -1,0 +1,3 @@
+assets/less/bs-less/labels.less
+assets/js/zurb-responsive-tables/responsive-tables.css
+system/libraries/Xmlrpcs.php
