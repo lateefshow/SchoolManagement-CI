@@ -1,0 +1,5 @@
+assets/js/bootstrap-tagsinput.min.js
+assets/js/uikit/addons/css/form-password.almost-flat.css
+assets/js/zurb-responsive-tables/stylesheets/orbit.css
+assets/js/select2/select2_locale_hr.js
+application/views/backend/teacher/student_information.php
