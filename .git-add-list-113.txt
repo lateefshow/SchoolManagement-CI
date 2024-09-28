@@ -1,0 +1,5 @@
+application/controllers/index.html
+system/helpers/dompdf/lib/fonts/DejaVuSerifCondensed-Bold.ttf
+assets/js/zurb-responsive-tables/javascripts/jquery.placeholder.min.js
+assets/js/select2/select2_locale_th.js
+application/views/backend/teacher/modal_student_profile.php
