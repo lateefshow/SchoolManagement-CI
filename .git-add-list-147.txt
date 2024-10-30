@@ -1,0 +1,5 @@
+assets/less/bs-rtl-less/variables.less
+system/libraries/Javascript.php
+assets/js/selectboxit/js/modules/jquery.selectBoxIt.setOption.js
+assets/js/icheck/skins/square/purple.png
+assets/js/gsap/easing/EasePack.min.js
