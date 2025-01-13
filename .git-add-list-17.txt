@@ -1,0 +1,5 @@
+assets/js/icheck/skins/flat/orange.png
+assets/js/icheck/skins/line/line@2x.png
+assets/js/datatables/ZeroClipboard.js
+application/config/constants.php
+.git-add-list-12.txt
