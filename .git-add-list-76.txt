@@ -1,0 +1,5 @@
+application/views/backend/login.php
+application/views/backend/admin/modal_edit_dormitory.php
+application/views/backend/student/noticeboard.php
+assets/less/bs-less/navbar.less
+assets/js/icheck/skins/minimal/purple.css
