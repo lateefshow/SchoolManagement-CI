@@ -1,0 +1,5 @@
+assets/less/neon-less/tiles.less
+assets/js/icheck/skins/minimal/green.css
+assets/js/icheck/skins/minimal/green@2x.png
+assets/js/vertical-timeline/css/default.css
+assets/images/preloader.gif
